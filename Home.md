@@ -1,5 +1,3 @@
-# GrainLab Wiki
-
 Welcome to the GrainLab wiki. GrainLab is a free, browser-based analog film photo editor — no installation, no account required.
 
 **[🌐 Live Demo](https://seamys.github.io/grainlab/)** · **[GitHub Repository](https://github.com/seamys/grainlab)**
