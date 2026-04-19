@@ -1,5 +1,3 @@
-# User Guide
-
 This guide covers everything you need to use GrainLab effectively — from loading your first image to exporting a finished batch.
 
 ---

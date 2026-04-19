@@ -1,5 +1,3 @@
-# Filter Pipeline
-
 Every image processed by GrainLab passes through 8 filter stages applied in a fixed order. Understanding this order helps when crafting presets or adding new effects.
 
 ---

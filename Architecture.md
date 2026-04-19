@@ -1,5 +1,3 @@
-# Architecture Overview
-
 GrainLab is a single-page application built with Vue 3 + TypeScript, bundled by Vite. This page describes the directory structure, data flow, and key subsystems.
 
 ---

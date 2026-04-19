@@ -1,5 +1,3 @@
-# Contributing
-
 Thank you for your interest in contributing to GrainLab! This page covers the development setup, workflow, and conventions you should follow.
 
 ---

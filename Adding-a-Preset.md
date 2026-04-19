@@ -1,5 +1,3 @@
-# Adding a Film Preset
-
 This guide walks through every step needed to add a new film simulation preset.
 
 ---

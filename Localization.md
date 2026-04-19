@@ -1,5 +1,3 @@
-# Localization
-
 GrainLab supports 9 languages. This page explains how to add a new language or update existing translations.
 
 ---

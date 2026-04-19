@@ -1,5 +1,3 @@
-# FAQ
-
 Frequently asked questions and troubleshooting tips.
 
 ---

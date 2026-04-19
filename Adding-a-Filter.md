@@ -1,5 +1,3 @@
-# Adding a Filter Effect
-
 This guide walks through every file that needs to be touched to add a brand-new filter effect end-to-end.
 
 ---
