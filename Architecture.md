@@ -175,3 +175,48 @@ Locale is auto-detected from `navigator.language` on first load and can be overr
 ## Theme
 
 Dark/light theme is toggled by adding/removing a CSS class on `<html>`. Design tokens (colors, spacing) are CSS custom properties defined in `src/styles/main.css`.
+
+---
+
+## PWA (Progressive Web App)
+
+GrainLab ships as a fully installable PWA powered by [`vite-plugin-pwa`](https://vite-pwa-org.netlify.app/) (Workbox under the hood).
+
+### Manifest
+
+Defined inline in `vite.config.ts`:
+
+| Field | Value |
+|-------|-------|
+| `name` | GrainLab – Film Grain & Color Grading |
+| `short_name` | GrainLab |
+| `display` | `standalone` (hides browser chrome when installed) |
+| `theme_color` / `background_color` | `#1a1a1a` (dark) |
+| `start_url` | `.` |
+| Icons | `pwa-192x192.png`, `pwa-512x512.png` (also used as maskable) |
+
+### Service Worker
+
+`registerType: 'autoUpdate'` — the service worker updates silently in the background. Users get the latest version on the next page load without any manual action.
+
+Workbox pre-caches all build artifacts matching `**/*.{js,css,html,ico,png,svg,woff2}`, so the app works fully **offline** after the first visit.
+
+### Icon files
+
+Located in `public/`:
+
+```
+public/
+├── favicon.ico
+├── apple-touch-icon.png   (180×180, for iOS home screen)
+├── pwa-192x192.png        (standard Android icon)
+└── pwa-512x512.png        (large icon + maskable)
+```
+
+To replace the icons, swap out these files and rebuild. The 512×512 image is also used as the maskable icon (ensure your artwork fits within the safe zone — roughly the inner 80% of the canvas).
+
+### Installing the app
+
+On desktop Chrome/Edge: click the **install** icon (⊕) in the address bar.  
+On Android: tap **Add to Home Screen** from the browser menu.  
+On iOS Safari: tap **Share → Add to Home Screen**.

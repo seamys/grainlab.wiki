@@ -92,3 +92,27 @@ See [Adding a Filter Effect](Adding-a-Filter).
 
 ### Where is the filter processing code?
 In `src/filters/`. Each effect is a self-contained module. See [Filter Pipeline](Filter-Pipeline) for an explanation of the processing order.
+
+---
+
+## PWA & Offline Use
+
+### Can I install GrainLab as an app?
+Yes. GrainLab is a Progressive Web App (PWA) and can be installed on any platform:
+
+- **Desktop (Chrome / Edge):** click the install icon (⊕) in the address bar.
+- **Android:** tap **Add to Home Screen** from the browser menu.
+- **iOS (Safari):** tap **Share → Add to Home Screen**.
+
+Once installed, it opens in its own window without browser chrome, just like a native app.
+
+### Does GrainLab work offline?
+Yes. After the first visit, all app assets (JS, CSS, images) are cached by the service worker. You can open and use GrainLab with no internet connection. Your gallery is stored in IndexedDB on-device, so your images are always available offline.
+
+### How does the app update?
+The service worker uses `autoUpdate` mode. When a new version is deployed, the service worker updates itself silently in the background. The new version is active the next time you reload or reopen the app — no manual action needed.
+
+### The app seems stuck on an old version. What do I do?
+1. Close all GrainLab tabs/windows.
+2. Reopen the app — the updated service worker should now be active.
+3. If still stale, open DevTools → Application → Service Workers → click **Unregister**, then reload.
